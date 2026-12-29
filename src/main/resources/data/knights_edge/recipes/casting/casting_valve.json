@@ -1,0 +1,23 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    " C ",
+    "CPC",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "knights_edge:casting_pipe"
+    }
+  },
+  "result": {
+    "item": "knights_edge:casting_valve",
+    "count": 1
+  },
+  "required_counts": {
+    "C": 2
+  }
+}

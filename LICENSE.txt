@@ -1,0 +1,123 @@
+Knight's Edge (骑士之锋 / KSE)
+Copyright (c) 2026 Sheralle (https://github.com/SheralleCarlos/Knights-Edge)
+All commercial rights reserved by the Copyright Holder.
+
+================================================================================
+LICENSE SUMMARY / 许可核心条款声明
+================================================================================
+
+This work (source code, compiled mod archives, models, textures, animations,
+audio assets, and documentation — collectively "Knight's Edge" / "KSE") is
+licensed to the public under the:
+
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (CC BY-NC-SA 4.0)
+  Canonical Legal Code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Under this license, third parties MAY:
+1. Share & Redistribute (Non-Commercial Modpacks Allowed):
+   Include and redistribute the unmodified mod in free, non-commercial
+   modpacks (e.g., CurseForge, Modrinth, community packs) provided that clear
+   attribution ("Sheralle — Knight's Edge") and a link to the official release
+   page (https://github.com/SheralleCarlos/Knights-Edge) are preserved.
+2. Adapt & Create Non-Commercial Derivatives (Open-Source ShareAlike Required):
+   Study, modify, or build non-commercial derivative works / add-ons ONLY if
+   the resulting derivative work is distributed under the exact same
+   CC BY-NC-SA 4.0 license AND its complete corresponding source code is made
+   publicly available (closed-source redistribution of modified builds is
+   strictly prohibited).
+
+Under this license, third parties MAY NOT:
+1. Commercial Use Prohibited (NC):
+   Sell, monetize, bundle into paid modpacks, place behind paywalls/sponsored
+   download gates, sell on commercial servers, or re-upload/sell this work or
+   any derivative on commercial platforms (including NetEase Minecraft China or
+   any paid marketplace) without prior written commercial authorization from
+   the Copyright Holder.
+
+Copyright Holder Reservation / 著作权人权利保留:
+- Nothing in this license restricts the sole Copyright Holder (Sheralle) from
+  exercising exclusive commercial rights, including publishing, licensing, or
+  selling Knight's Edge commercially on any platform (including NetEase
+  Minecraft China / 网易我的世界开发者平台) or offering separate commercial
+  licenses.
+- Violation of any condition above automatically terminates your rights under
+  this license in accordance with CC BY-NC-SA 4.0 Section 6(a).
+
+================================================================================
+CREATIVE COMMONS ATTRIBUTION-NONCOMMERCIAL-SHAREALIKE 4.0 INTERNATIONAL
+(CC BY-NC-SA 4.0) — KEY OPERATIVE TERMS
+================================================================================
+
+By exercising the Licensed Rights (defined below), You accept and agree to be
+bound by the terms and conditions of this Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International Public License
+("Public License").
+
+Section 1 — Definitions.
+a. Adapted Material means material subject to Copyright and Similar Rights that
+   is derived from or based upon the Licensed Material and in which the
+   Licensed Material is translated, altered, arranged, transformed, or
+   otherwise modified in a manner requiring permission under the Copyright and
+   Similar Rights held by the Licensor.
+b. Adapter's License means the license You apply to Your Copyright and Similar
+   Rights in Your contributions to Adapted Material in accordance with the
+   terms and conditions of this Public License.
+c. BY-NC-SA Compatible License means a license listed at
+   creativecommons.org/compatiblelicenses, approved by Creative Commons as
+   essentially the equivalent of this Public License.
+d. NonCommercial means not primarily intended for or directed towards
+   commercial advantage or monetary compensation.
+e. Share means to provide material to the public by any means or process that
+   requires permission under the Licensed Rights, such as reproduction, public
+   display, public performance, distribution, dissemination, communication, or
+   importation, and to make material available to the public including in ways
+   that members of the public may access the material from a place and at a
+   time individually chosen by them.
+
+Section 2 — Scope & License Grant.
+Subject to the terms and conditions of this Public License, the Licensor hereby
+grants You a worldwide, royalty-free, non-sublicensable, non-exclusive,
+irrevocable license to exercise the Licensed Rights in the Licensed Material to:
+A. reproduce and Share the Licensed Material, in whole or in part, for
+   NonCommercial purposes only; and
+B. produce, reproduce, and Share Adapted Material for NonCommercial purposes
+   only.
+
+Section 3 — License Conditions.
+Your exercise of the Licensed Rights is expressly made subject to the following
+conditions:
+a. Attribution:
+   1. Retain identification of the creator (Sheralle), copyright notice,
+      license notice, disclaimer of warranties, and URI/hyperlink to the
+      Licensed Material (https://github.com/SheralleCarlos/Knights-Edge).
+   2. Indicate if You modified the Licensed Material and retain an indication
+      of any previous modifications.
+   3. Indicate the Licensed Material is licensed under this Public License and
+      include the text of, or the URI or hyperlink to, this Public License.
+b. ShareAlike (and Corresponding Source Code):
+   In addition to the conditions in Section 3(a), if You Share Adapted Material
+   You produce, the Adapter's License You apply must be a Creative Commons
+   license with the same License Elements (BY-NC-SA 4.0) or a BY-NC-SA
+   Compatible License, and You must publicly provide the complete corresponding
+   source code of Your Adapted Material under the same license without adding
+   any additional restrictions or effective technological measures.
+
+Section 5 — Disclaimer of Warranties and Limitation of Liability.
+Unless otherwise separately undertaken by the Licensor, to the extent possible,
+the Licensor offers the Licensed Material as-is and as-available, and makes no
+representations or warranties of any kind concerning the Licensed Material,
+whether express, implied, statutory, or other.
+
+Section 6 — Term and Termination.
+a. This Public License applies for the term of the Copyright and Similar Rights
+   licensed here. However, if You fail to comply with this Public License, then
+   Your rights under this Public License terminate automatically.
+b. For the avoidance of doubt, the Licensor may also offer the Licensed
+   Material under separate terms or conditions or stop distributing the
+   Licensed Material at any time; however, doing so will not terminate this
+   Public License for compliant licensees.
+
+Full verbatim legal text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans

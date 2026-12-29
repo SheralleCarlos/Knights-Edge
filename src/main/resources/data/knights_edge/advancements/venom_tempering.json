@@ -1,0 +1,23 @@
+{
+  "parent": "knights_edge:breaking_bad_alchemist",
+  "display": {
+    "icon": {
+      "item": "knights_edge:bioweapon_advancement_emblem"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.venom_tempering.title"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.venom_tempering.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "venom_tempering": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

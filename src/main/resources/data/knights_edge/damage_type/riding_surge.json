@@ -1,0 +1,6 @@
+{
+  "message_id": "riding_surge",
+  "scaling": "never",
+  "exhaustion": 0.15,
+  "effects": "hurt"
+}

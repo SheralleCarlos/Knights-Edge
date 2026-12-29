@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "101",
+    "I I",
+    "   "
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:cobbled_deepslate_slab"
+    },
+    "0": {
+      "item": "minecraft:smooth_stone_slab"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "knights_edge:casting_table",
+    "count": 1
+  }
+}

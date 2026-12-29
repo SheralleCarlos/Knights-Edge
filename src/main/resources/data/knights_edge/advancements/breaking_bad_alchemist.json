@@ -1,0 +1,23 @@
+{
+  "parent": "knights_edge:root",
+  "display": {
+    "icon": {
+      "item": "knights_edge:breaking_bad_alchemist_emblem"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.breaking_bad_alchemist.title"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.breaking_bad_alchemist.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "breaking_bad_alchemist": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

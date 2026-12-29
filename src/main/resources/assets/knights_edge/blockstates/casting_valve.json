@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,mirrored=false": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=north,mirrored=true": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=south,mirrored=false": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=south,mirrored=true": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=east,mirrored=false": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=east,mirrored=true": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=west,mirrored=false": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    },
+    "facing=west,mirrored=true": {
+      "model": "knights_edge:block/casting/valve_pose_0"
+    }
+  }
+}

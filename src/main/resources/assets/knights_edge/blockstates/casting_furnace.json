@@ -1,0 +1,386 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "north",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_lower"
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "north",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_upper"
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "east",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "east",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "south",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "south",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "west",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "legacy": "true",
+        "facing": "west",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting_furnace_upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "legacy": "false",
+            "facing": "north"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "assembly_cell": "!4"
+              },
+              {
+                "half": "upper"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_controller"
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "2",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c4"
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "3",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c4"
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "4",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c4"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "legacy": "false",
+            "facing": "east"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "assembly_cell": "!4"
+              },
+              {
+                "half": "upper"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_controller",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "2",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "3",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "4",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "legacy": "false",
+            "facing": "south"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "assembly_cell": "!4"
+              },
+              {
+                "half": "upper"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_controller",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "2",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "3",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "4",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "legacy": "false",
+            "facing": "west"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "assembly_cell": "!4"
+              },
+              {
+                "half": "upper"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_controller",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "2",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "3",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "legacy": "false",
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_cell": "4",
+        "half": "lower",
+        "assembly_height": "4",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c4",
+        "y": 270
+      }
+    }
+  ]
+}

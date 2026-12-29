@@ -1,0 +1,4 @@
+{
+  "loader": "knights_edge:casting_furnace_bank",
+  "textures": {"particle": "minecraft:block/deepslate_bricks"}
+}

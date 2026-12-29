@@ -1,0 +1,10 @@
+{
+  "type": "knights_edge:casting_melting",
+  "ingredient": {
+    "item": "minecraft:cobblestone"
+  },
+  "content": "knights_edge:stone",
+  "minimum_temperature": 1000,
+  "result_amount": 100,
+  "processing_ticks": 100
+}

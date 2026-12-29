@@ -1,0 +1,23 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "BCB",
+    "   ",
+    "BCB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "required_counts": {
+    "B": 4
+  },
+  "result": {
+    "item": "knights_edge:casting_tank",
+    "count": 1
+  }
+}

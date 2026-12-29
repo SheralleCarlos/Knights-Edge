@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "knights_edge:iron_gehead"
+    },
+    {
+      "item": "knights_edge:iron_spear_shaft"
+    }
+  ],
+  "result": {
+    "item": "knights_edge:iron_ge"
+  }
+}

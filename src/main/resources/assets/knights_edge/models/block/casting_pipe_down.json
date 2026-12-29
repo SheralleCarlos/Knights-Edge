@@ -1,0 +1,258 @@
+{
+  "ambientocclusion": true,
+  "gui_light": "side",
+  "textures": {
+    "t0": "knights_edge:block/casting/copper_block",
+    "particle": "knights_edge:block/casting/copper_block"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        7,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            7,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "south": {
+          "uv": [
+            9,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            7,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            7,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "down"
+        }
+      },
+      "shade": true
+    },
+    {
+      "from": [
+        9,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            7,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "up": {
+          "uv": [
+            9,
+            6,
+            10,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            9,
+            6,
+            10,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "down"
+        }
+      },
+      "shade": true
+    },
+    {
+      "from": [
+        7,
+        0,
+        6
+      ],
+      "to": [
+        9,
+        16,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "up": {
+          "uv": [
+            7,
+            6,
+            9,
+            7
+          ],
+          "texture": "#t0",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            7,
+            9,
+            9,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "down"
+        }
+      },
+      "shade": true
+    },
+    {
+      "from": [
+        7,
+        0,
+        9
+      ],
+      "to": [
+        9,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            9,
+            16
+          ],
+          "texture": "#t0"
+        },
+        "up": {
+          "uv": [
+            7,
+            9,
+            9,
+            10
+          ],
+          "texture": "#t0",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            7,
+            6,
+            9,
+            7
+          ],
+          "texture": "#t0",
+          "cullface": "down"
+        }
+      },
+      "shade": true
+    }
+  ]
+}

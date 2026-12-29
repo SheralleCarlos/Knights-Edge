@@ -1,0 +1,5 @@
+{
+  "casting_outline_pickup": "coremods/casting_selection.js",
+  "casting_world_context": "coremods/casting_world_context.js",
+  "spear_offhand": "coremods/spear_offhand.js"
+}

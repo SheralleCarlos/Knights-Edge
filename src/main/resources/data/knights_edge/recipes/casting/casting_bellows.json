@@ -1,0 +1,29 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "BVB",
+    "BLB",
+    "BHB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "V": {
+      "item": "minecraft:lever"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "required_counts": {
+    "B": 4
+  },
+  "result": {
+    "item": "knights_edge:casting_bellows",
+    "count": 1
+  }
+}

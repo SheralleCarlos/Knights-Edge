@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "knights_edge:item/venom_tempering_advancement"
+  }
+}

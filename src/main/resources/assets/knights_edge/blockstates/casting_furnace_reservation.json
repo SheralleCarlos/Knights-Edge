@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    {"apply": {"model": "knights_edge:block/casting_furnace_reservation"}}
+  ]
+}

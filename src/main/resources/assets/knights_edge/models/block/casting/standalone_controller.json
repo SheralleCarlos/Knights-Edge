@@ -1,0 +1,57 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "gui_light": "side",
+  "textures": {
+    "t0": "minecraft:block/deepslate_bricks",
+    "t1": "knights_edge:block/casting/polished_deepslate",
+    "t2": "knights_edge:block/casting/iron_block",
+    "t3": "knights_edge:block/casting/copper_block",
+    "t4": "knights_edge:block/casting/temperature_dial",
+    "particle": "minecraft:block/deepslate_bricks",
+    "t5": "minecraft:block/deepslate_top",
+    "t6": "minecraft:block/deepslate",
+    "t7": "minecraft:block/oak_planks",
+    "t8": "minecraft:item/leather"
+  },
+  "elements": [],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "loader": "knights_edge:casting_modular_complete",
+  "casting_part": "static",
+  "casting_mesh": "knights_edge:casting/context/standalone_controller.json"
+}

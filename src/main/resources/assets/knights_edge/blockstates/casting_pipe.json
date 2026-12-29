@@ -1,0 +1,220 @@
+{
+  "variants": {
+    "ingress=north,egress=north": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=north,egress=east": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=north,egress=south": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=north,egress=west": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 270,
+      "uvlock": false
+    },
+    "ingress=north,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=north,egress=down": {
+      "model": "knights_edge:block/casting_pipe_elbow_down",
+      "x": 0,
+      "y": 180,
+      "uvlock": false
+    },
+    "ingress=east,egress=north": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=east,egress=east": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=east,egress=south": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=east,egress=west": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=east,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=east,egress=down": {
+      "model": "knights_edge:block/casting_pipe_elbow_down",
+      "x": 0,
+      "y": 270,
+      "uvlock": false
+    },
+    "ingress=south,egress=north": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=south,egress=east": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=south,egress=south": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=south,egress=west": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 180,
+      "uvlock": false
+    },
+    "ingress=south,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=south,egress=down": {
+      "model": "knights_edge:block/casting_pipe_elbow_down",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=west,egress=north": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 270,
+      "uvlock": false
+    },
+    "ingress=west,egress=east": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=west,egress=south": {
+      "model": "knights_edge:block/casting_pipe_elbow_horizontal",
+      "x": 0,
+      "y": 180,
+      "uvlock": false
+    },
+    "ingress=west,egress=west": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=west,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=west,egress=down": {
+      "model": "knights_edge:block/casting_pipe_elbow_down",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=up,egress=north": {
+      "model": "knights_edge:block/casting_pipe_elbow",
+      "x": 0,
+      "y": 180,
+      "uvlock": false
+    },
+    "ingress=up,egress=east": {
+      "model": "knights_edge:block/casting_pipe_elbow",
+      "x": 0,
+      "y": 270,
+      "uvlock": false
+    },
+    "ingress=up,egress=south": {
+      "model": "knights_edge:block/casting_pipe_elbow",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=up,egress=west": {
+      "model": "knights_edge:block/casting_pipe_elbow",
+      "x": 0,
+      "y": 90,
+      "uvlock": false
+    },
+    "ingress=up,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=up,egress=down": {
+      "model": "knights_edge:block/casting_pipe_down",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=north": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=east": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=south": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=west": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=up": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    },
+    "ingress=down,egress=down": {
+      "model": "knights_edge:block/casting_pipe_horizontal",
+      "x": 0,
+      "y": 0,
+      "uvlock": false
+    }
+  }
+}

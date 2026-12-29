@@ -1,0 +1,24 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "CBC",
+    "B B",
+    "CBC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    }
+  },
+  "required_counts": {
+    "B": 4,
+    "C": 2
+  },
+  "result": {
+    "item": "knights_edge:casting_cooler",
+    "count": 1
+  }
+}

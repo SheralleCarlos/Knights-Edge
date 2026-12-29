@@ -1,0 +1,23 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "BBB",
+    "BHB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "required_counts": {
+    "B": 4
+  },
+  "result": {
+    "item": "knights_edge:casting_flux_port",
+    "count": 1
+  }
+}

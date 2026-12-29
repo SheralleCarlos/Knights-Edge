@@ -1,0 +1,23 @@
+{
+  "parent": "knights_edge:breaking_bad_alchemist",
+  "display": {
+    "icon": {
+      "item": "knights_edge:venom_tempering_emblem"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.caustic_self_trial.title"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.caustic_self_trial.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "caustic_self_trial": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "2",
+        "assembly_cell": "10",
+        "orientation": "north",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c10"
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "3",
+        "assembly_cell": "19",
+        "orientation": "north",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c19"
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "4",
+        "assembly_cell": "28",
+        "orientation": "north",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c28"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "orientation": "north"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "facing": "!north"
+              },
+              {
+                "assembly_height": "2",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "3",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "4",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|29|30|31|32|33|34|35"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_material"
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "2",
+        "assembly_cell": "10",
+        "orientation": "east",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c10",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "3",
+        "assembly_cell": "19",
+        "orientation": "east",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c19",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "4",
+        "assembly_cell": "28",
+        "orientation": "east",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c28",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "orientation": "east"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "facing": "!east"
+              },
+              {
+                "assembly_height": "2",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "3",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "4",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|29|30|31|32|33|34|35"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_material",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "2",
+        "assembly_cell": "10",
+        "orientation": "south",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c10",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "3",
+        "assembly_cell": "19",
+        "orientation": "south",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c19",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "4",
+        "assembly_cell": "28",
+        "orientation": "south",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c28",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "orientation": "south"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "facing": "!south"
+              },
+              {
+                "assembly_height": "2",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "3",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "4",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|29|30|31|32|33|34|35"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_material",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "2",
+        "assembly_cell": "10",
+        "orientation": "west",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h2_c10",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "3",
+        "assembly_cell": "19",
+        "orientation": "west",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h3_c19",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "casting_assembled": "true",
+        "hollow": "true",
+        "assembly_height": "4",
+        "assembly_cell": "28",
+        "orientation": "west",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/hollow_h4_c28",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "orientation": "west"
+          },
+          {
+            "OR": [
+              {
+                "casting_assembled": "false"
+              },
+              {
+                "hollow": "false"
+              },
+              {
+                "facing": "!west"
+              },
+              {
+                "assembly_height": "2",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "3",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35"
+              },
+              {
+                "assembly_height": "4",
+                "assembly_cell": "0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|29|30|31|32|33|34|35"
+              }
+            ]
+          }
+        ]
+      },
+      "apply": {
+        "model": "knights_edge:block/casting/standalone_material",
+        "y": 270
+      }
+    }
+  ]
+}

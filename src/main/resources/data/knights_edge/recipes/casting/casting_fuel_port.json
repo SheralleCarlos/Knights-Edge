@@ -1,0 +1,23 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "BBB",
+    "BFB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "required_counts": {
+    "B": 4
+  },
+  "result": {
+    "item": "knights_edge:casting_fuel_port",
+    "count": 1
+  }
+}

@@ -1,0 +1,1245 @@
+{
+  "schema": "casting_gas_projection_v2",
+  "source_geometry_sha256": "BB11536F2772EC7BF04F0AEB5741F69C1C5779175B2633794DBE598EEF6B9596",
+  "method": "Offline exact per-cell frozen convex clipping/union; sealed reference/pipe void once; moving and actual well liquid runtime displacement.",
+  "layouts": {
+    "H2": {
+      "stationary_units3": 4334.978374678678,
+      "cells": [
+        {
+          "offset": [
+            -1,
+            0,
+            -2
+          ],
+          "stationary_units3": 199.25
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "stationary_units3": 78.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -2
+          ],
+          "stationary_units3": 172
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            -1
+          ],
+          "stationary_units3": 200
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "stationary_units3": 112
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -1
+          ],
+          "stationary_units3": 24
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            0
+          ],
+          "stationary_units3": 222.75
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "stationary_units3": 119.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "stationary_units3": 179.92812499995836
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -2
+          ],
+          "stationary_units3": 228.875
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -2
+          ],
+          "stationary_units3": 20.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -2
+          ],
+          "stationary_units3": 195
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -1
+          ],
+          "stationary_units3": 293.0729122092312
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -1
+          ],
+          "stationary_units3": 215.79738993557243
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            0
+          ],
+          "stationary_units3": 1530.559
+        },
+        {
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "stationary_units3": 177.46671893700744
+        },
+        {
+          "offset": [
+            1,
+            1,
+            0
+          ],
+          "stationary_units3": 256.1292285969086
+        }
+      ],
+      "reported_stationary_units3": 4334.978374684562,
+      "sealed_void_units3": 810.1909999999999,
+      "domain_units3": 56144.00000000001,
+      "static_free_m3": 12.45088638313509
+    },
+    "H3": {
+      "stationary_units3": 6702.978374678679,
+      "cells": [
+        {
+          "offset": [
+            -1,
+            0,
+            -2
+          ],
+          "stationary_units3": 199.25
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "stationary_units3": 78.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -2
+          ],
+          "stationary_units3": 172
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            -1
+          ],
+          "stationary_units3": 200
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "stationary_units3": 112
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -1
+          ],
+          "stationary_units3": 24
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            0
+          ],
+          "stationary_units3": 222.75
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "stationary_units3": 119.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "stationary_units3": 179.92812499995836
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -2
+          ],
+          "stationary_units3": 244.25
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -2
+          ],
+          "stationary_units3": 20.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -1
+          ],
+          "stationary_units3": 111.99999999999999
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -1
+          ],
+          "stationary_units3": 23.999999999999996
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            0
+          ],
+          "stationary_units3": 1848.625
+        },
+        {
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "stationary_units3": 5.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -2
+          ],
+          "stationary_units3": 160.625
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -2
+          ],
+          "stationary_units3": 195
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -1
+          ],
+          "stationary_units3": 181.07291220923165
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -1
+          ],
+          "stationary_units3": 191.79738993557308
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            0
+          ],
+          "stationary_units3": 1665.934
+        },
+        {
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "stationary_units3": 172.21671893700744
+        },
+        {
+          "offset": [
+            1,
+            2,
+            0
+          ],
+          "stationary_units3": 256.12922859690855
+        }
+      ],
+      "reported_stationary_units3": 6702.978374684555,
+      "sealed_void_units3": 1962.191,
+      "domain_units3": 87120,
+      "static_free_m3": 19.154011383135085
+    },
+    "H3_tank": {
+      "stationary_units3": 7166.444739013534,
+      "cells": [
+        {
+          "offset": [
+            -1,
+            0,
+            -2
+          ],
+          "stationary_units3": 199.25
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "stationary_units3": 78.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -2
+          ],
+          "stationary_units3": 172
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            -1
+          ],
+          "stationary_units3": 200
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "stationary_units3": 112
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -1
+          ],
+          "stationary_units3": 24
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            0
+          ],
+          "stationary_units3": 222.75
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "stationary_units3": 119.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "stationary_units3": 179.92812499995836
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -2
+          ],
+          "stationary_units3": 244.25
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -2
+          ],
+          "stationary_units3": 20.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -1
+          ],
+          "stationary_units3": 123.81249999999999
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -1
+          ],
+          "stationary_units3": 24.187499999999996
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            0
+          ],
+          "stationary_units3": 1848.625
+        },
+        {
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "stationary_units3": 5.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -2
+          ],
+          "stationary_units3": 160.625
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -2
+          ],
+          "stationary_units3": 195
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -1
+          ],
+          "stationary_units3": 168.58750000000018
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -1
+          ],
+          "stationary_units3": 655.7992187499999
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            0
+          ],
+          "stationary_units3": 1665.934
+        },
+        {
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "stationary_units3": 172.16666666666688
+        },
+        {
+          "offset": [
+            1,
+            2,
+            0
+          ],
+          "stationary_units3": 256.12922859690855
+        }
+      ],
+      "reported_stationary_units3": 7166.470411720937,
+      "sealed_void_units3": 1962.191,
+      "domain_units3": 87120,
+      "static_free_m3": 19.040860415279898
+    },
+    "H4": {
+      "stationary_units3": 9070.978374678678,
+      "cells": [
+        {
+          "offset": [
+            -1,
+            0,
+            -2
+          ],
+          "stationary_units3": 199.25
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "stationary_units3": 78.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -2
+          ],
+          "stationary_units3": 172
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            -1
+          ],
+          "stationary_units3": 200
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "stationary_units3": 112
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -1
+          ],
+          "stationary_units3": 24
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            0
+          ],
+          "stationary_units3": 222.75
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "stationary_units3": 119.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "stationary_units3": 179.92812499995836
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -2
+          ],
+          "stationary_units3": 244.25
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -2
+          ],
+          "stationary_units3": 20.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -1
+          ],
+          "stationary_units3": 111.99999999999999
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -1
+          ],
+          "stationary_units3": 23.999999999999996
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            0
+          ],
+          "stationary_units3": 1848.625
+        },
+        {
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "stationary_units3": 5.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -2
+          ],
+          "stationary_units3": 176
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            0
+          ],
+          "stationary_units3": 1984
+        },
+        {
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            -2
+          ],
+          "stationary_units3": 160.625
+        },
+        {
+          "offset": [
+            0,
+            3,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            3,
+            -2
+          ],
+          "stationary_units3": 195
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            -1
+          ],
+          "stationary_units3": 181.07291220923165
+        },
+        {
+          "offset": [
+            0,
+            3,
+            -1
+          ],
+          "stationary_units3": 191.79738993557308
+        },
+        {
+          "offset": [
+            1,
+            3,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            0
+          ],
+          "stationary_units3": 1665.934
+        },
+        {
+          "offset": [
+            0,
+            3,
+            0
+          ],
+          "stationary_units3": 172.21671893700744
+        },
+        {
+          "offset": [
+            1,
+            3,
+            0
+          ],
+          "stationary_units3": 256.12922859690855
+        }
+      ],
+      "reported_stationary_units3": 9070.978374684562,
+      "sealed_void_units3": 3114.1910000000003,
+      "domain_units3": 118096.00000000001,
+      "static_free_m3": 25.85713638313509
+    },
+    "H4_tank": {
+      "stationary_units3": 9982.444739013532,
+      "cells": [
+        {
+          "offset": [
+            -1,
+            0,
+            -2
+          ],
+          "stationary_units3": 199.25
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "stationary_units3": 78.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -2
+          ],
+          "stationary_units3": 172
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            -1
+          ],
+          "stationary_units3": 200
+        },
+        {
+          "offset": [
+            0,
+            0,
+            -1
+          ],
+          "stationary_units3": 112
+        },
+        {
+          "offset": [
+            1,
+            0,
+            -1
+          ],
+          "stationary_units3": 24
+        },
+        {
+          "offset": [
+            -1,
+            0,
+            0
+          ],
+          "stationary_units3": 222.75
+        },
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "stationary_units3": 119.25
+        },
+        {
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "stationary_units3": 179.92812499995836
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -2
+          ],
+          "stationary_units3": 244.25
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -2
+          ],
+          "stationary_units3": 20.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            -1
+          ],
+          "stationary_units3": 123.81249999999999
+        },
+        {
+          "offset": [
+            0,
+            1,
+            -1
+          ],
+          "stationary_units3": 24.187499999999996
+        },
+        {
+          "offset": [
+            1,
+            1,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            1,
+            0
+          ],
+          "stationary_units3": 1848.625
+        },
+        {
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "stationary_units3": 5.25
+        },
+        {
+          "offset": [
+            1,
+            1,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -2
+          ],
+          "stationary_units3": 176
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -2
+          ],
+          "stationary_units3": 208
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            -1
+          ],
+          "stationary_units3": 58.18750000000017
+        },
+        {
+          "offset": [
+            0,
+            2,
+            -1
+          ],
+          "stationary_units3": 500.82421875000006
+        },
+        {
+          "offset": [
+            1,
+            2,
+            -1
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            2,
+            0
+          ],
+          "stationary_units3": 1984
+        },
+        {
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            2,
+            0
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            -2
+          ],
+          "stationary_units3": 160.625
+        },
+        {
+          "offset": [
+            0,
+            3,
+            -2
+          ],
+          "stationary_units3": 0
+        },
+        {
+          "offset": [
+            1,
+            3,
+            -2
+          ],
+          "stationary_units3": 195
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            0,
+            3,
+            -1
+          ],
+          "stationary_units3": 602.9749999999999
+        },
+        {
+          "offset": [
+            1,
+            3,
+            -1
+          ],
+          "stationary_units3": 110.4
+        },
+        {
+          "offset": [
+            -1,
+            3,
+            0
+          ],
+          "stationary_units3": 1665.934
+        },
+        {
+          "offset": [
+            0,
+            3,
+            0
+          ],
+          "stationary_units3": 172.16666666666688
+        },
+        {
+          "offset": [
+            1,
+            3,
+            0
+          ],
+          "stationary_units3": 256.12922859690855
+        }
+      ],
+      "reported_stationary_units3": 9982.450465346503,
+      "sealed_void_units3": 3114.1910000000003,
+      "domain_units3": 118096.00000000001,
+      "static_free_m3": 25.6346104152799
+    }
+  },
+  "motion": {
+    "piston": {
+      "min": [
+        36.15,
+        6.265625,
+        45.446666666666665
+      ],
+      "max": [
+        43.85,
+        9.35,
+        45.63
+      ]
+    },
+    "rod": {
+      "min": [
+        39.65,
+        6.65,
+        45.55
+      ],
+      "max": [
+        40.35,
+        7.35,
+        49.5
+      ]
+    },
+    "grip": {
+      "min": [
+        37,
+        6.4,
+        49.5
+      ],
+      "max": [
+        43,
+        7.6,
+        50.3
+      ]
+    },
+    "travel_units": 2.5,
+    "stationary_swept_overlap_units3": 0
+  },
+  "domain_authority": "Legacy gas_cavity_by_layout metrics and bellows only, proven unchanged S044. Pressure uses vacuum_domains_v1 exact independent domains, NOT this old whole envelope."
+}

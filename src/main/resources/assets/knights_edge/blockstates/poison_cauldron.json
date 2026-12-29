@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "knights_edge:block/poison_cauldron_empty"
+    },
+    "level=1": {
+      "model": "knights_edge:block/poison_cauldron_level1"
+    },
+    "level=2": {
+      "model": "knights_edge:block/poison_cauldron_level2"
+    },
+    "level=3": {
+      "model": "knights_edge:block/poison_cauldron"
+    }
+  }
+}

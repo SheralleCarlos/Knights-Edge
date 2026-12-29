@@ -1,0 +1,6 @@
+{
+  "message_id": "mounted_charge",
+  "scaling": "never",
+  "exhaustion": 0.1,
+  "effects": "hurt"
+}

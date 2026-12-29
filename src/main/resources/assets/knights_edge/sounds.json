@@ -1,0 +1,196 @@
+{
+  "block.poison_cauldron.sludge.level1": {
+    "subtitle": "subtitles.knights_edge.poison_cauldron.sludge",
+    "sounds": [
+      "knights_edge:block/poison_cauldron_sludge_level1"
+    ]
+  },
+  "block.poison_cauldron.sludge.level2": {
+    "subtitle": "subtitles.knights_edge.poison_cauldron.sludge",
+    "sounds": [
+      "knights_edge:block/poison_cauldron_sludge_level2"
+    ]
+  },
+  "block.poison_cauldron.sludge.level3": {
+    "subtitle": "subtitles.knights_edge.poison_cauldron.sludge",
+    "sounds": [
+      "knights_edge:block/poison_cauldron_sludge_level3"
+    ]
+  },
+  "action.hammer_deepslate": {
+    "subtitle": "subtitles.knights_edge.action.hammer_deepslate",
+    "sounds": [
+      "knights_edge:action/hammer_deepslate_01",
+      "knights_edge:action/hammer_deepslate_02",
+      "knights_edge:action/hammer_deepslate_03",
+      "knights_edge:action/hammer_deepslate_04"
+    ]
+  },
+  "action.bellows_pull_push": {
+    "subtitle": "subtitles.knights_edge.action.bellows_pull_push",
+    "sounds": [
+      "knights_edge:action/bellows_pull_push_01",
+      "knights_edge:action/bellows_pull_push_02",
+      "knights_edge:action/bellows_pull_push_03"
+    ]
+  },
+  "action.valve_copper_turn": {
+    "subtitle": "subtitles.knights_edge.action.valve_copper_turn",
+    "sounds": [
+      "knights_edge:action/valve_copper_turn_05"
+    ]
+  },
+  "action.valve_copper_shake": {
+    "subtitle": "subtitles.knights_edge.action.valve_copper_shake",
+    "sounds": [
+      "knights_edge:action/valve_copper_shake_01"
+    ]
+  },
+  "action.material_wood_drop": {
+    "subtitle": "subtitles.knights_edge.action.material_wood_drop",
+    "sounds": [
+      "knights_edge:action/material_wood_drop_01",
+      "knights_edge:action/material_wood_drop_02"
+    ]
+  },
+  "action.material_stone_drop": {
+    "subtitle": "subtitles.knights_edge.action.material_stone_drop",
+    "sounds": [
+      "knights_edge:action/material_stone_drop_02",
+      "knights_edge:action/material_stone_drop_03",
+      "knights_edge:action/material_stone_drop_04"
+    ]
+  },
+  "action.material_ingot_drop": {
+    "subtitle": "subtitles.knights_edge.action.material_ingot_drop",
+    "sounds": [
+      "knights_edge:action/material_ingot_drop_01"
+    ]
+  },
+  "action.material_diamond_drop": {
+    "subtitle": "subtitles.knights_edge.action.material_diamond_drop",
+    "sounds": [
+      "knights_edge:action/material_diamond_drop_01"
+    ]
+  },
+  "action.fuel_solid_insert": {
+    "subtitle": "subtitles.knights_edge.action.fuel_solid_insert",
+    "sounds": [
+      "knights_edge:action/fuel_solid_insert_01",
+      "knights_edge:action/fuel_solid_insert_02"
+    ]
+  },
+  "action.fuel_lava_pour": {
+    "subtitle": "subtitles.knights_edge.action.fuel_lava_pour",
+    "sounds": [
+      "knights_edge:action/fuel_lava_pour_01"
+    ]
+  },
+  "action.shield_thrust_motion": {
+    "subtitle": "subtitles.knights_edge.action.shield_thrust_motion",
+    "sounds": [
+      "knights_edge:action/shield_thrust_motion_01"
+    ]
+  },
+  "action.shield_bash_impact": {
+    "subtitle": "subtitles.knights_edge.action.shield_bash_impact",
+    "sounds": [
+      "knights_edge:action/shield_bash_impact_01"
+    ]
+  },
+  "action.venom_temper_start": {
+    "subtitle": "subtitles.knights_edge.action.venom_temper_start",
+    "sounds": [
+      "knights_edge:action/venom_temper_start"
+    ]
+  },
+  "action.ge_hook_swing": {
+    "subtitle": "subtitles.knights_edge.action.ge_hook_swing",
+    "sounds": [
+      "knights_edge:action/ge_hook_swing_01",
+      "knights_edge:action/ge_hook_swing_02"
+    ]
+  },
+  "action.ge_hook_hit": {
+    "subtitle": "subtitles.knights_edge.action.ge_hook_hit",
+    "sounds": [
+      "knights_edge:action/ge_hook_hit_01",
+      "knights_edge:action/ge_hook_hit_02"
+    ]
+  },
+  "action.ge_smash_windup": {
+    "subtitle": "subtitles.knights_edge.action.ge_smash_windup",
+    "sounds": [
+      "knights_edge:action/ge_smash_windup_01"
+    ]
+  },
+  "action.ge_smash_impact": {
+    "subtitle": "subtitles.knights_edge.action.ge_smash_impact",
+    "sounds": [
+      "knights_edge:action/ge_smash_impact_01",
+      "knights_edge:action/ge_smash_impact_02"
+    ]
+  },
+  "action.spear_thrust_swing": {
+    "subtitle": "subtitles.knights_edge.action.spear_thrust_swing",
+    "sounds": [
+      "knights_edge:action/spear_thrust_swing_01",
+      "knights_edge:action/spear_thrust_swing_02"
+    ]
+  },
+  "action.spear_thrust_hit": {
+    "subtitle": "subtitles.knights_edge.action.spear_thrust_hit",
+    "sounds": [
+      "knights_edge:action/spear_thrust_hit_01",
+      "knights_edge:action/spear_thrust_hit_02"
+    ]
+  },
+  "action.spear_phalanx_brace": {
+    "subtitle": "subtitles.knights_edge.action.spear_phalanx_brace",
+    "sounds": [
+      "knights_edge:action/spear_phalanx_brace_01",
+      "knights_edge:action/spear_phalanx_brace_02"
+    ]
+  },
+  "action.spear_flurry_thrust": {
+    "subtitle": "subtitles.knights_edge.action.spear_flurry_thrust",
+    "sounds": [
+      "knights_edge:action/spear_flurry_thrust_01",
+      "knights_edge:action/spear_flurry_thrust_02",
+      "knights_edge:action/spear_flurry_thrust_03"
+    ]
+  },
+  "action.stance_charge": {
+    "subtitle": "subtitles.knights_edge.action.stance_charge",
+    "sounds": [
+      "knights_edge:action/stance_charge_01"
+    ]
+  },
+  "action.stance_sweep": {
+    "subtitle": "subtitles.knights_edge.action.stance_sweep",
+    "sounds": [
+      "knights_edge:action/stance_sweep_01",
+      "knights_edge:action/stance_sweep_02"
+    ]
+  },
+  "action.spear_mount_thrust": {
+    "subtitle": "subtitles.knights_edge.action.spear_mount_thrust",
+    "sounds": [
+      "knights_edge:action/spear_mount_thrust_01",
+      "knights_edge:action/spear_mount_thrust_02"
+    ]
+  },
+  "action.spear_mount_charge": {
+    "subtitle": "subtitles.knights_edge.action.spear_mount_charge",
+    "sounds": [
+      "knights_edge:action/spear_mount_charge_01"
+    ]
+  },
+  "action.spear_elytra_strike": {
+    "subtitle": "subtitles.knights_edge.action.spear_elytra_strike",
+    "sounds": [
+      "knights_edge:action/spear_elytra_strike_01",
+      "knights_edge:action/spear_elytra_strike_02"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "compatibilityLevel": "JAVA_17",
+  "package": "com.sheralle.knightsedge.client.mixin",
+  "plugin": "com.sheralle.knightsedge.client.mixin.CastingUploadMixinPluginV001",
+  "client": [
+    "CastingBufferSegmentMixinV001",
+    "CastingVertexBufferMixinV001",
+    "PlayerRendererElytraFixMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

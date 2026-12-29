@@ -1,0 +1,6 @@
+{
+  "message_id": "phantom_flurry",
+  "scaling": "never",
+  "exhaustion": 0.1,
+  "effects": "hurt"
+}

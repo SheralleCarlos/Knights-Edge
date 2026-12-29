@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": ["knights_edge:casting_furnace", "knights_edge:casting_table", "knights_edge:stoneplate_workbench", "knights_edge:casting_pipe",
+    "knights_edge:casting_material_port", "knights_edge:casting_flux_port", "knights_edge:casting_bellows", "knights_edge:casting_temperature_gauge",
+    "knights_edge:casting_casing", "knights_edge:casting_furnace_reservation",
+    "knights_edge:casting_fuel_port", "knights_edge:casting_tank", "knights_edge:casting_cooler", "knights_edge:casting_valve",
+    "knights_edge:poison_cauldron"]
+}

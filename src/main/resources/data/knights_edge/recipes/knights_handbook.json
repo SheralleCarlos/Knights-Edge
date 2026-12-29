@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "minecraft:iron_nugget" },
+    { "item": "minecraft:stick" }
+  ],
+  "result": {
+    "item": "knights_edge:knights_handbook",
+    "count": 1
+  }
+}

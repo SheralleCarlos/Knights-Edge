@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "knights_edge:block/casting_fuel_port",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "knights_edge:block/casting_fuel_port",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "knights_edge:block/casting_fuel_port",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "knights_edge:block/casting_fuel_port",
+      "y": 270
+    }
+  }
+}

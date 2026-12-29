@@ -1,0 +1,35 @@
+{
+  "parent": "knights_edge:first_spear",
+  "display": {
+    "icon": {
+      "item": "knights_edge:diamond_ge"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.diamond_polearm.title"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.diamond_polearm.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_top_polearm": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "knights_edge:diamond_spear",
+              "knights_edge:netherite_spear",
+              "knights_edge:diamond_ge",
+              "knights_edge:netherite_ge"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

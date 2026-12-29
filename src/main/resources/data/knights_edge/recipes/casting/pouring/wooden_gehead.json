@@ -1,0 +1,11 @@
+{
+  "type": "knights_edge:casting_pouring",
+  "content": "knights_edge:wooden",
+  "mold_type": "knights_edge:gehead",
+  "amount": 200,
+  "cooling_ticks": 60,
+  "result": {
+    "item": "knights_edge:wooden_gehead",
+    "count": 1
+  }
+}

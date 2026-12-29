@@ -1,0 +1,10 @@
+{
+  "type": "knights_edge:casting_melting",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "content": "knights_edge:iron",
+  "minimum_temperature": 1500,
+  "result_amount": 100,
+  "processing_ticks": 100
+}

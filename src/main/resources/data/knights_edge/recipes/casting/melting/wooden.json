@@ -1,0 +1,10 @@
+{
+  "type": "knights_edge:casting_melting",
+  "ingredient": {
+    "tag": "minecraft:planks"
+  },
+  "content": "knights_edge:wooden",
+  "minimum_temperature": 300,
+  "result_amount": 100,
+  "processing_ticks": 100
+}

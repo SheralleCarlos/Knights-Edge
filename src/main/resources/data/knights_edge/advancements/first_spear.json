@@ -1,0 +1,36 @@
+{
+  "parent": "knights_edge:first_forge",
+  "display": {
+    "icon": {
+      "item": "knights_edge:iron_spear"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.first_spear.title"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.first_spear.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "knights_edge:wooden_spear",
+              "knights_edge:stone_spear",
+              "knights_edge:iron_spear",
+              "knights_edge:diamond_spear",
+              "knights_edge:netherite_spear"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

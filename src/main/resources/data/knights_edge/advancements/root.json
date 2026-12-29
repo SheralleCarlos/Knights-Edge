@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "knights_edge:ke_advancement_emblem"
+    },
+    "title": {
+      "translate": "advancements.knights_edge.root.title",
+      "color": "#FFD76A"
+    },
+    "description": {
+      "translate": "advancements.knights_edge.root.description"
+    },
+    "background": "knights_edge:textures/gui/advancements/ke_background.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "root": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

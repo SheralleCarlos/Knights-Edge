@@ -1,0 +1,11 @@
+{
+  "type": "knights_edge:casting_pouring",
+  "content": "knights_edge:netherite",
+  "mold_type": "knights_edge:spearhead",
+  "amount": 200,
+  "cooling_ticks": 60,
+  "result": {
+    "item": "knights_edge:netherite_spearhead",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "knights_edge:block/casting_tank"
+    },
+    "half=upper": {
+      "model": "knights_edge:block/casting_tank"
+    }
+  }
+}

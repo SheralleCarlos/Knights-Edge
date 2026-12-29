@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "knights_edge:casting_frozen",
+  "casting_frozen_part": "standalone/fuel",
+  "ambientocclusion": true
+}

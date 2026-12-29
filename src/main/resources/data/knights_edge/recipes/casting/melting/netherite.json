@@ -1,0 +1,10 @@
+{
+  "type": "knights_edge:casting_melting",
+  "ingredient": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "content": "knights_edge:netherite",
+  "minimum_temperature": 3000,
+  "result_amount": 100,
+  "processing_ticks": 100
+}

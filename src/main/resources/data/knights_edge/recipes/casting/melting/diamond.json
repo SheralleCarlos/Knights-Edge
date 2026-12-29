@@ -1,0 +1,10 @@
+{
+  "type": "knights_edge:casting_melting",
+  "ingredient": {
+    "item": "minecraft:diamond"
+  },
+  "content": "knights_edge:diamond",
+  "minimum_temperature": 2400,
+  "result_amount": 100,
+  "processing_ticks": 100
+}

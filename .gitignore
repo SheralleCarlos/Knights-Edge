@@ -1,0 +1,25 @@
+# Build & Gradle
+build/
+.gradle/
+run/
+run-data/
+mcmodsrepo/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+out/
+*.launch
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+*.jfr

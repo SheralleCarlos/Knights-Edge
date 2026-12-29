@@ -1,0 +1,26 @@
+{
+  "type": "knights_edge:counted_shaped",
+  "pattern": [
+    "BIB",
+    "BHB",
+    "B B"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "I": {
+      "item": "minecraft:iron_bars"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "required_counts": {
+    "B": 4
+  },
+  "result": {
+    "item": "knights_edge:casting_material_port",
+    "count": 1
+  }
+}
