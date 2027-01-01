@@ -195,7 +195,7 @@ public final class CountedShapedRecipe implements CraftingRecipe, IShapedRecipe<
         return height;
     }
 
-    int requiredCount(int recipeSlot) {
+    public int requiredCount(int recipeSlot) {
         return requiredCounts[recipeSlot];
     }
 

@@ -1,15 +1,8 @@
 package com.sheralle.knightsedge.enchantment;
 
-import com.sheralle.knightsedge.item.GeItem;
-import net.minecraft.world.item.ItemStack;
-
+/** Polearm-exclusive skill cooldown reduction (applies to both Spear and Ge). */
 public final class BalanceEnchantment extends SpearOnlyEnchantment {
     public BalanceEnchantment() {
         super(Rarity.UNCOMMON, 4);
-    }
-
-    @Override
-    public boolean canEnchant(ItemStack stack) {
-        return super.canEnchant(stack) && !(stack.getItem() instanceof GeItem);
     }
 }

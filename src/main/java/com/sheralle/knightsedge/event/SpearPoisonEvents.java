@@ -1,9 +1,10 @@
 package com.sheralle.knightsedge.event;
 
 import com.mojang.logging.LogUtils;
-import com.sheralle.knightsedge.item.GeItem;
 import com.sheralle.knightsedge.item.SpearItem;
+import com.sheralle.knightsedge.registry.ModEnchantments;
 import com.sheralle.knightsedge.registry.ModMobEffects;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraftforge.event.AnvilUpdateEvent;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageTypes;
@@ -41,9 +42,9 @@ public class SpearPoisonEvents {
             return;
         }
 
-        if (!(left.getItem() instanceof SpearItem) || left.getItem() instanceof GeItem) {
+        if (!(left.getItem() instanceof SpearItem)) {
             LOGGER.debug(
-                    "Venomous anvil block | leftItem={} | rightItem={} | level={} | reason=left_not_spear",
+                    "Venomous anvil block | leftItem={} | rightItem={} | level={} | reason=left_not_mod_weapon",
                     ForgeRegistries.ITEMS.getKey(left.getItem()),
                     ForgeRegistries.ITEMS.getKey(right.getItem()),
                     rightVenomousLevel
@@ -179,10 +180,7 @@ public class SpearPoisonEvents {
     }
 
     private static int getVenomousLevel(ItemStack stack) {
-        if (stack.getItem() instanceof SpearItem spearItem) {
-            return spearItem.getVenomousLevel(stack);
-        }
-        return 0;
+        return EnchantmentHelper.getEnchantments(stack).getOrDefault(ModEnchantments.VENOMOUS.get(), 0);
     }
 
     private static String formatDouble(double value) {

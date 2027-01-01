@@ -2,7 +2,6 @@ package com.sheralle.knightsedge.event;
 
 import com.mojang.logging.LogUtils;
 import com.sheralle.knightsedge.block.PoisonCauldronBlock;
-import com.sheralle.knightsedge.item.GeItem;
 import com.sheralle.knightsedge.item.SpearItem;
 import net.minecraft.network.chat.Component;
 import net.minecraft.ChatFormatting;
@@ -26,8 +25,7 @@ public class SpearPoisonRefillEvents {
             return;
         }
 
-        if (!(event.getItemStack().getItem() instanceof SpearItem spearItem)
-                || event.getItemStack().getItem() instanceof GeItem) {
+        if (!(event.getItemStack().getItem() instanceof SpearItem spearItem)) {
             return;
         }
 

@@ -3,3 +3,8 @@
 # are changed when only line endings change.
 src/generated/**/.cache/cache text eol=lf
 src/generated/**/*.json text eol=lf
+src/main/resources/**/*.json text eol=lf
+src/main/resources/**/*.mcmeta text eol=lf
+src/main/resources/**/*.fsh text eol=lf
+src/main/resources/**/*.vsh text eol=lf
+src/main/resources/**/*.properties text eol=lf

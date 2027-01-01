@@ -329,6 +329,10 @@ public final class CastingWallModelsV009 implements IUnbakedGeometry<CastingWall
         for(int i=0;i<4;i++)if(vertices[i*stride+axis]!=target)return null;
         return d;
     }
+    static BakedModel cellModel(CastingWallDataV009.Key key) {
+        BakedModel raw = Minecraft.getInstance().getModelManager().getModel(BANK);
+        return raw instanceof Bank bank ? bank.models.get(key) : null;
+    }
     private static final class Bank extends BakedModelWrapper<BakedModel> {
         final Map<CastingWallDataV009.Key,BakedModel> models;
         Bank(Map<CastingWallDataV009.Key,BakedModel> models,TextureAtlasSprite sprite) {

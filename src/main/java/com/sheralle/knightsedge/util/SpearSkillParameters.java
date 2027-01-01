@@ -50,6 +50,13 @@ public final class SpearSkillParameters {
         return cooldownTicks(balanceLevel) / 5;
     }
 
+    /** Ge Riding Surge cooldown reduction via polearm-wide Balance (-10 ticks / -0.5s per level, min 10t). */
+    public static int ridingSurgeCooldownTicks(int baseTicks, int balanceLevel) {
+        int clampedBase = Math.max(10, baseTicks);
+        int clampedLevel = Math.max(0, Math.min(4, balanceLevel));
+        return Math.max(10, clampedBase - 10 * clampedLevel);
+    }
+
     /** Total durability, not remaining durability: vanilla shield 336 -> 34. */
     public static int shieldDurabilityLoss(int maxDamage) {
         return maxDamage <= 0 ? 0 : (int) Math.ceil(maxDamage * SHIELD_DURABILITY_RATIO);

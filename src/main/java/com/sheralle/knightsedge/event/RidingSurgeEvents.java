@@ -188,8 +188,10 @@ public final class RidingSurgeEvents {
         int cooldown;
         double skillRatio;
         if (enhanced) {
-            cooldown = Math.max(10, KnightsEdgeConfig.COMMON_SPEC.isLoaded()
+            int baseCooldown = Math.max(10, KnightsEdgeConfig.COMMON_SPEC.isLoaded()
                     ? KnightsEdgeConfig.GE_RIDING_SURGE_COOLDOWN_TICKS.get() : 60);
+            int balanceLevel = EnchantmentHelper.getItemEnchantmentLevel(ModEnchantments.BALANCE.get(), stack);
+            cooldown = com.sheralle.knightsedge.util.SpearSkillParameters.ridingSurgeCooldownTicks(baseCooldown, balanceLevel);
             double baseRatio = KnightsEdgeConfig.COMMON_SPEC.isLoaded()
                     ? KnightsEdgeConfig.GE_RIDING_SURGE_DAMAGE_RATIO.get() : 1.35D;
             double levelBonus = KnightsEdgeConfig.COMMON_SPEC.isLoaded()
@@ -303,6 +305,7 @@ public final class RidingSurgeEvents {
                 target.knockback(kb, -knockDir.x, -knockDir.z);
                 target.hurtMarked = true;
                 if (sweep.enhanced) {
+                    SpearPoisonEvents.afterSkillDamage(player, target, mainHand, before);
                     serverLevel.sendParticles(ParticleTypes.CRIT, target.getX(),
                             target.getY() + target.getBbHeight() * 0.55D, target.getZ(), 8, 0.28D, 0.25D, 0.28D, 0.14D);
                 }

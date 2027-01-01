@@ -39,7 +39,8 @@ public final class KnightsHandbookScreen extends Screen {
     private static final int TAB_GAP = 3;
     private static final int PAGE_W = 152;
     private static final int CHAPTER_COUNT = 6;
-    private static final int SPREADS_PER_CHAPTER = 2;
+    private static final int[] SPREADS_PER_CHAPTER = {2, 2, 2, 2, 3, 2};
+    private static final int TOTAL_SPREADS = 13;
 
     // Warm medieval parchment + oxblood leather + Zhou bronze palette
     private static final int COL_LEATHER_OUTER = 0xFF2B1012;
@@ -86,16 +87,22 @@ public final class KnightsHandbookScreen extends Screen {
 
     private final List<ItemHitbox> itemHitboxes = new ArrayList<>();
     private final List<TabHitbox> tabHitboxes = new ArrayList<>();
+    private final List<ActionHitbox> actionHitboxes = new ArrayList<>();
     private int prevBtnX, prevBtnY, nextBtnX, nextBtnY;
     private static final int NAV_W = 54;
     private static final int NAV_H = 14;
+
+    private int ponderPreviewHeight = 3;
+    private int ponderCachedHeight = -1;
+    private List<FurnacePonderScreen.BlockEntry> ponderPreviewBlocks;
+    private final long ponderStartNs = System.nanoTime();
 
     private ItemStack[] tabIcons;
 
     public KnightsHandbookScreen(int initialChapter, int initialSpread) {
         super(Component.translatable("item.knights_edge.knights_handbook"));
         this.chapter = Math.max(0, Math.min(CHAPTER_COUNT - 1, initialChapter));
-        this.spread = Math.max(0, Math.min(SPREADS_PER_CHAPTER - 1, initialSpread));
+        this.spread = Math.max(0, Math.min(SPREADS_PER_CHAPTER[this.chapter] - 1, initialSpread));
     }
 
     @Override
@@ -151,6 +158,7 @@ public final class KnightsHandbookScreen extends Screen {
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         this.renderBackground(g);
         itemHitboxes.clear();
+        actionHitboxes.clear();
 
         for (TabHitbox tab : tabHitboxes) {
             if (tab.index != chapter) {
@@ -163,7 +171,7 @@ public final class KnightsHandbookScreen extends Screen {
         int leftX = bookX + 16;
         int rightX = bookX + 188;
         int topY = bookY + 13;
-        renderSpreadContent(g, leftX, rightX, topY);
+        renderSpreadContent(g, leftX, rightX, topY, mouseX, mouseY);
         renderNavigation(g, mouseX, mouseY);
 
         for (ItemHitbox box : itemHitboxes) {
@@ -243,10 +251,9 @@ public final class KnightsHandbookScreen extends Screen {
     }
 
     private void renderNavigation(GuiGraphics g, int mouseX, int mouseY) {
-        int globalPage = chapter * SPREADS_PER_CHAPTER + spread;
-        int totalPages = CHAPTER_COUNT * SPREADS_PER_CHAPTER;
+        int globalPage = globalSpreadIndex();
         boolean canPrev = globalPage > 0;
-        boolean canNext = globalPage < totalPages - 1;
+        boolean canNext = globalPage < TOTAL_SPREADS - 1;
 
         drawNavButton(g, prevBtnX, prevBtnY, tr("handbook.knights_edge.nav.prev"),
                 canPrev, canPrev && inRect(mouseX, mouseY, prevBtnX, prevBtnY, NAV_W, NAV_H));
@@ -254,7 +261,7 @@ public final class KnightsHandbookScreen extends Screen {
                 canNext, canNext && inRect(mouseX, mouseY, nextBtnX, nextBtnY, NAV_W, NAV_H));
 
         Component chFooter = Component.translatable("handbook.knights_edge.footer.zone",
-                tr(TAB_KEYS[chapter]), spread + 1, SPREADS_PER_CHAPTER);
+                tr(TAB_KEYS[chapter]), spread + 1, SPREADS_PER_CHAPTER[chapter]);
         int cfW = this.font.width(chFooter);
         g.drawString(this.font, chFooter, bookX + 16 + (PAGE_W - cfW) / 2 + 24, bookY + BOOK_H - 19, COL_INK_MUTED, false);
 
@@ -273,13 +280,17 @@ public final class KnightsHandbookScreen extends Screen {
         g.drawString(this.font, text, x + (NAV_W - tw) / 2, y + 3, fg, enabled);
     }
 
-    private void renderSpreadContent(GuiGraphics g, int lx, int rx, int ty) {
+    private void renderSpreadContent(GuiGraphics g, int lx, int rx, int ty, int mouseX, int mouseY) {
         switch (chapter) {
             case 0 -> { if (spread == 0) renderZoneCore1(g, lx, rx, ty); else renderZoneCore2(g, lx, rx, ty); }
             case 1 -> { if (spread == 0) renderZoneInfantry1(g, lx, rx, ty); else renderZoneInfantry2(g, lx, rx, ty); }
             case 2 -> { if (spread == 0) renderZoneCavalry1(g, lx, rx, ty); else renderZoneCavalry2(g, lx, rx, ty); }
             case 3 -> { if (spread == 0) renderZoneBuilds1(g, lx, rx, ty); else renderZoneBuilds2(g, lx, rx, ty); }
-            case 4 -> { if (spread == 0) renderZoneForge1(g, lx, rx, ty); else renderZoneForge2(g, lx, rx, ty); }
+            case 4 -> {
+                if (spread == 0) renderZoneForge1(g, lx, rx, ty, mouseX, mouseY);
+                else if (spread == 1) renderZoneForgePonder(g, lx, rx, ty, mouseX, mouseY);
+                else renderZoneForge2(g, lx, rx, ty);
+            }
             default -> { if (spread == 0) renderZoneMastery1(g, lx, rx, ty); else renderZoneMastery2(g, lx, rx, ty); }
         }
     }
@@ -486,8 +497,8 @@ public final class KnightsHandbookScreen extends Screen {
                 "handbook.knights_edge.z4.s2.b3_b", COL_JADE);
     }
 
-    // ==================== ZONE 5: 锻铸 (FORGING, FURNACES & ALLOY) ====================
-    private void renderZoneForge1(GuiGraphics g, int lx, int rx, int ty) {
+    // ==================== ZONE 5: 锻铸 (FORGING, 3D PONDER, FURNACES & ALLOY) ====================
+    private void renderZoneForge1(GuiGraphics g, int lx, int rx, int ty, int mouseX, int mouseY) {
         int y = drawPageHeader(g, lx, ty, "handbook.knights_edge.z5.s1.l_title", COL_AMBER);
         ItemStack spearMold = new ItemStack(CastingRegistry.MOLD.get());
         spearMold.getOrCreateTag().putString("MoldType", "knights_edge:spearhead");
@@ -512,8 +523,88 @@ public final class KnightsHandbookScreen extends Screen {
                 itemStack(CastingRegistry.TANK.get())
         ));
         ry = drawParagraph(g, rx, ry + 3, "handbook.knights_edge.z5.s1.r_p1");
-        ry = drawFurnaceTiers(g, rx, ry + 4);
-        drawParagraphMuted(g, rx, ry + 3, "handbook.knights_edge.z5.s1.r_note");
+        ry = drawFurnaceTiers(g, rx, ry + 3);
+        drawActionButton(g, rx, ry + 4, PAGE_W, 17, "ponder_open",
+                tr("handbook.knights_edge.fg.ponder_btn"), COL_AMBER, mouseX, mouseY);
+    }
+
+    private void renderZoneForgePonder(GuiGraphics g, int lx, int rx, int ty, int mouseX, int mouseY) {
+        int y = drawPageHeader(g, lx, ty, "handbook.knights_edge.fg.ponder.l_title", COL_AMBER);
+
+        int vpX = lx, vpY = y + 1, vpW = PAGE_W, vpH = 98;
+        g.fill(vpX, vpY, vpX + vpW, vpY + vpH, COL_BRONZE_DARK);
+        g.fill(vpX + 1, vpY + 1, vpX + vpW - 1, vpY + vpH - 1, 0xFF1A1512);
+        g.fillGradient(vpX + 1, vpY + 1, vpX + vpW - 1, vpY + vpH - 1, 0xFF14110F, 0xFF241C16);
+
+        if (ponderPreviewBlocks == null || ponderCachedHeight != ponderPreviewHeight) {
+            ponderPreviewBlocks = FurnacePonderScreen.buildBlueprint(ponderPreviewHeight);
+            ponderCachedHeight = ponderPreviewHeight;
+        }
+        float elapsedSec = (System.nanoTime() - ponderStartNs) / 1.0E9F;
+        float previewYaw = -36.0F + elapsedSec * 18.0F;
+
+        g.flush();
+        g.enableScissor(vpX + 1, vpY + 1, vpX + vpW - 1, vpY + vpH - 1);
+        FurnacePonderScreen.render3DScene(g, vpX + vpW * 0.52F, vpY + vpH * 0.57F, 13.8F,
+                previewYaw, 26.0F, ponderPreviewBlocks, ponderPreviewHeight,
+                FurnacePonderScreen.STEP_COUNT - 1, 3.0F, elapsedSec, false);
+        g.disableScissor();
+
+        g.pose().pushPose();
+        g.pose().translate(0.0F, 0.0F, 440.0F);
+        Component tag = Component.translatable("ponder.knights_edge.preview_badge",
+                ponderPreviewHeight, FurnacePonderScreen.furnaceTotalCapacity(ponderPreviewHeight));
+        int tw = this.font.width(tag);
+        g.fill(vpX + 4, vpY + 4, vpX + tw + 10, vpY + 15, 0xCC1E1712);
+        g.drawString(this.font, tag, vpX + 7, vpY + 6, 0xFFE8B458, false);
+        g.pose().popPose();
+
+        int pillY = vpY + vpH + 4;
+        int pillW = (PAGE_W - 8) / 3;
+        for (int h = 2; h <= 4; h++) {
+            int px = lx + (h - 2) * (pillW + 4);
+            boolean sel = (ponderPreviewHeight == h);
+            drawActionButton(g, px, pillY, pillW, 14, "ponder_h" + h,
+                    Component.translatable("ponder.knights_edge.height_tag", h),
+                    sel ? COL_AMBER : COL_BRONZE_DARK, mouseX, mouseY);
+        }
+
+        drawActionButton(g, lx, pillY + 18, PAGE_W, 18, "ponder_open",
+                tr("handbook.knights_edge.fg.ponder_btn_full"), COL_CRIMSON, mouseX, mouseY);
+
+        int ry = drawPageHeader(g, rx, ty, "handbook.knights_edge.fg.ponder.r_title", COL_AMBER) - 2;
+        int[] stepAccents = {COL_AMBER, COL_AMBER, COL_STEEL, COL_AMBER, COL_JADE, COL_CRIMSON};
+        int maxTextW = PAGE_W - 21;
+        for (int s = 0; s < FurnacePonderScreen.STEP_COUNT; s++) {
+            int rowH = 21;
+            boolean hov = inRect(mouseX, mouseY, rx, ry, PAGE_W, rowH);
+            g.fill(rx, ry, rx + PAGE_W, ry + rowH, hov ? 0xFFF2E2BE : COL_CARD_BG);
+            drawRectOutline(g, rx, ry, rx + PAGE_W, ry + rowH, hov ? COL_AMBER : COL_CARD_BORDER);
+            g.fill(rx + 3, ry + 5, rx + 14, ry + 16, stepAccents[s]);
+            g.drawString(this.font, String.valueOf(s + 1), rx + 6, ry + 7, 0xFFFFF4DC, false);
+
+            String titleStr = this.font.plainSubstrByWidth(
+                    tr("ponder.knights_edge.step." + (s + 1) + ".title").getString(), maxTextW);
+            String shortStr = this.font.plainSubstrByWidth(
+                    tr("handbook.knights_edge.fg.ponder.step" + (s + 1) + "_short").getString(), maxTextW);
+            g.drawString(this.font, titleStr, rx + 18, ry + 2, COL_INK_DARK, false);
+            g.drawString(this.font, shortStr, rx + 18, ry + 11, COL_INK_MUTED, false);
+            actionHitboxes.add(new ActionHitbox("ponder_step_" + s, rx, ry, PAGE_W, rowH));
+            ry += rowH + 2;
+        }
+        drawParagraphMuted(g, rx, ry + 1, "handbook.knights_edge.fg.ponder.r_hint");
+    }
+
+    private void drawActionButton(GuiGraphics g, int x, int y, int w, int h, String actionId,
+                                  Component label, int accent, int mouseX, int mouseY) {
+        boolean hov = inRect(mouseX, mouseY, x, y, w, h);
+        int fill = hov ? brighten(accent, 22) : accent;
+        int border = hov ? COL_BRONZE_HI : COL_BRONZE_MID;
+        g.fill(x, y, x + w, y + h, border);
+        g.fill(x + 1, y + 1, x + w - 1, y + h - 1, fill);
+        int tw = this.font.width(label);
+        g.drawString(this.font, label, x + (w - tw) / 2, y + (h - 8) / 2, 0xFFFFF5DF, true);
+        actionHitboxes.add(new ActionHitbox(actionId, x, y, w, h));
     }
 
     private void renderZoneForge2(GuiGraphics g, int lx, int rx, int ty) {
@@ -798,6 +889,12 @@ public final class KnightsHandbookScreen extends Screen {
     @Override
     public boolean mouseClicked(double mouseX, double mouseY, int button) {
         if (button == 0) {
+            for (ActionHitbox act : actionHitboxes) {
+                if (act.contains(mouseX, mouseY)) {
+                    handleAction(act.id);
+                    return true;
+                }
+            }
             for (TabHitbox tab : tabHitboxes) {
                 if (tab.contains(mouseX, mouseY)) {
                     if (chapter != tab.index || spread != 0) {
@@ -812,6 +909,32 @@ public final class KnightsHandbookScreen extends Screen {
             if (inRect(mouseX, mouseY, nextBtnX, nextBtnY, NAV_W, NAV_H)) return turnPage(+1);
         }
         return super.mouseClicked(mouseX, mouseY, button);
+    }
+
+    private void handleAction(String actionId) {
+        if ("ponder_open".equals(actionId)) {
+            playFlipSound();
+            Minecraft.getInstance().setScreen(new FurnacePonderScreen(this, ponderPreviewHeight));
+            return;
+        }
+        if (actionId.startsWith("ponder_h") && actionId.length() == 9) {
+            int h = actionId.charAt(8) - '0';
+            if (h >= 2 && h <= 4 && h != ponderPreviewHeight) {
+                ponderPreviewHeight = h;
+                playFlipSound();
+            }
+            return;
+        }
+        if (actionId.startsWith("ponder_step_")) {
+            try {
+                int step = Integer.parseInt(actionId.substring("ponder_step_".length()));
+                playFlipSound();
+                FurnacePonderScreen screen = new FurnacePonderScreen(this, ponderPreviewHeight);
+                screen.setStepAndPause(step, false);
+                Minecraft.getInstance().setScreen(screen);
+            } catch (NumberFormatException ignored) {
+            }
+        }
     }
 
     @Override
@@ -841,12 +964,25 @@ public final class KnightsHandbookScreen extends Screen {
         return super.keyPressed(keyCode, scanCode, modifiers);
     }
 
+    private int globalSpreadIndex() {
+        int idx = 0;
+        for (int c = 0; c < chapter; c++) idx += SPREADS_PER_CHAPTER[c];
+        return idx + spread;
+    }
+
     private boolean turnPage(int delta) {
-        int cur = chapter * SPREADS_PER_CHAPTER + spread;
-        int next = Math.max(0, Math.min(CHAPTER_COUNT * SPREADS_PER_CHAPTER - 1, cur + delta));
+        int cur = globalSpreadIndex();
+        int next = Math.max(0, Math.min(TOTAL_SPREADS - 1, cur + delta));
         if (next == cur) return false;
-        chapter = next / SPREADS_PER_CHAPTER;
-        spread = next % SPREADS_PER_CHAPTER;
+        int rem = next;
+        for (int c = 0; c < CHAPTER_COUNT; c++) {
+            if (rem < SPREADS_PER_CHAPTER[c]) {
+                chapter = c;
+                spread = rem;
+                break;
+            }
+            rem -= SPREADS_PER_CHAPTER[c];
+        }
         playFlipSound();
         return true;
     }
@@ -887,5 +1023,8 @@ public final class KnightsHandbookScreen extends Screen {
     }
     private record TabHitbox(int index, int x, int y, int w, int h) {
         boolean contains(double mx, double my) { return inRect(mx, my, x, y - 3, w, h + 6); }
+    }
+    private record ActionHitbox(String id, int x, int y, int w, int h) {
+        boolean contains(double mx, double my) { return inRect(mx, my, x, y, w, h); }
     }
 }
