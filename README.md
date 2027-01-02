@@ -5,7 +5,7 @@
 <h1 align="center">骑士之锋 · Knight's Edge (KSE)</h1>
 
 <p align="center">
-  <strong>Minecraft 1.20.1 · Forge 47.4.10+ · Version <code>1.20.1-1.0.0-beta</code></strong><br/>
+  <strong>Minecraft 1.20.1 · Forge 47.4.10+ · Version <code>1.20.1-1.0.1-beta</code></strong><br/>
   一款注重真实冷兵器攻防博弈、速度动能结算、淬毒消耗与多方块深板岩铸造体系的原创玩法模组。<br/>
   <em>A Minecraft 1.20.1 (Forge) gameplay mod focused on grounded cold-weapon combat, shield counterplay, velocity kinetics, venom tempering, and a multiblock deepslate casting foundry.</em>
 </p>
@@ -37,18 +37,19 @@
 </p>
 
 ### 3. 腐液淬毒与多方块深板岩铸造 · Venom Tempering & Multiblock Deepslate Foundry
-通过腐液炼药锅浸锅淬毒持续压血，并亲手搭建多高度深板岩铸造炉，体验鼓风控温、液压测压、铜阀浇注与合金强化的完整铸造工艺。
+通过腐液炼药锅浸锅淬毒持续压血，并亲手搭建多高度深板岩铸造炉，体验石板刻模、鼓风控温、液压测压、铜阀浇注与合金强化的完整铸造工艺；原生可选兼容 **JEI / EMI / REI** 三大配方管理器。
 
 <p align="center">
   <img src="assets/screenshots/04_venom_cauldron.jpg" alt="Caustic Poison Cauldron" width="49%" />
   <img src="assets/screenshots/05_deepslate_foundry.jpg" alt="Multiblock Deepslate Casting Foundry" width="49%" />
 </p>
 
-### 4. 游戏内图文兵典 · In-Game Illustrated Handbook
-内置按步战、骑空、淬附、锻铸与实战流派分类的双页图文图鉴，随时翻阅操作要领、附魔联动与深板岩铸造说明。
+### 4. 游戏内图文兵典与 3D 锻造炉思索 · Illustrated Handbook & 3D Furnace Ponder
+内置按步战、骑空、淬附、锻铸与实战流派分类的双页图文图鉴，内置机械动力思索风格 **3D 交互式锻造炉搭建引导**（支持 H2/H3/H4 炉高切换、分步动画与自由拖拽旋转），并完整支持 **10 国语言**（简中/繁中/文言文/英/日/韩/德/法/意/西）。
 
 <p align="center">
-  <img src="assets/screenshots/06_illustrated_handbook.jpg" alt="In-Game Illustrated Handbook" width="720" />
+  <img src="assets/screenshots/06_illustrated_handbook.jpg" alt="In-Game Illustrated Handbook" width="49%" />
+  <img src="assets/screenshots/07_furnace_ponder_3d.jpg" alt="Interactive 3D Casting Furnace Ponder" width="49%" />
 </p>
 
 ---
@@ -57,6 +58,7 @@
 
 - **Minecraft**: `1.20.1`
 - **Mod Loader**: `Forge 47.4.10+`
+- **Optional Recipe Viewers**: `JEI` / `EMI` / `REI` (zero hard dependencies)
 - **Java**: `JDK 17`
 - **License**: **`CC BY-NC-SA 4.0`** (see [`LICENSE.txt`](LICENSE.txt))
   - ✅ 允许署名后原样收录进**非盈利**整合包免费分发
